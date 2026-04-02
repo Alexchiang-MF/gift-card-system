@@ -1,0 +1,45 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+frontend/dist/
+
+# Frontend build artifacts copied into backend
+backend/static/
+
+# Storage runtime data (preserve directory structure via .gitkeep)
+backend/storage/documents/invoices/*
+backend/storage/documents/sorting_details/*
+!backend/storage/documents/invoices/.gitkeep
+!backend/storage/documents/sorting_details/.gitkeep
+
+# Windows build/operational scripts
+*.bat
+*.docx
+
+# Release archives
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

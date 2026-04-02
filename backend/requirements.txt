@@ -1,0 +1,13 @@
+fastapi>=0.111
+uvicorn[standard]>=0.29
+sqlalchemy[asyncio]>=2.0
+aiosqlite>=0.20
+asyncpg>=0.29
+alembic>=1.13
+pydantic>=2.7
+pydantic-settings>=2.3
+python-socketio>=5.11
+python-multipart>=0.0.9
+openpyxl>=3.1
+aiofiles>=23.0
+python-dotenv>=1.0
